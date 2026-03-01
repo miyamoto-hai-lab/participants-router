@@ -25,7 +25,7 @@
         "php": "^8.2",
         "ext-json": "*",
         "halaxa/json-machine": "^1.2",
-        "illuminate/database": "^12.41",
+        "illuminate/database": "^12.53",
         "illuminate/events": "^12.41",
         "monolog/monolog": "^2.8",
         "php-di/php-di": "^6.4",
